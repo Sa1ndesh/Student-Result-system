@@ -1,0 +1,36 @@
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# XAMPP specific files
+xampp/
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment variables
+.env
+*.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+/vendor/
+
+# System Files
+.DS_Store
+Thumbs.db
